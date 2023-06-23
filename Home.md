@@ -1,4 +1,6 @@
-Welcome to the Hayabusa wiki!
+Instagram - @saurabhthesam 
+
+Welcome to the Hayabusa wiki! Instagram - @saurabhthesam
 The Suzuki Hayabusa: A Legendary Superbike
 
 The Suzuki Hayabusa, often referred to as simply the 'Busa, is a legendary motorcycle that has captivated motorcycle enthusiasts around the world. Since its introduction in 1999, the Hayabusa has set new standards for speed, power, and overall performance, cementing its place as one of the most iconic superbikes in history.
@@ -22,3 +24,5 @@ In recent years, Suzuki introduced the third-generation Hayabusa in 2021, markin
 The Hayabusa's enduring popularity is a testament to its groundbreaking performance, timeless design, and unwavering reputation as the epitome of a superbike. It has achieved legendary status in the motorcycle world, with a devoted following of enthusiasts who appreciate its unique blend of power, speed, and style.
 
 As the motorcycle industry evolves, the Suzuki Hayabusa continues to push the boundaries of what is possible in terms of performance and engineering. Whether on the racetrack or the open road, the Hayabusa remains a symbol of excellence, embodying the spirit of speed and adventure.
+
+Instagram - @saurabhthesam 
